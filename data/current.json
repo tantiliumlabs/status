@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T07:12:44.705Z",
-  "overall": "operational",
+  "updatedAt": "2026-11-29T16:19:02.418Z",
+  "overall": "maintenance",
   "maintenanceMode": {
     "title": "Tantilium is in maintenance mode",
     "message": "We're carrying out planned work on the platform, so the console, sign-in and API are offline for now. Your apps and data are safe. We'll post updates here and bring services back as soon as the work is finished."
@@ -27,9 +27,10 @@
       "id": "website",
       "name": "Website",
       "description": "tantilium.cloud",
-      "since": "2026-11-25T19:12:29.660Z",
-      "status": "operational",
-      "latencyMs": 607
+      "since": "2026-11-29T16:19:02.418Z",
+      "status": "maintenance",
+      "latencyMs": 7544,
+      "reason": "Maintenance mode"
     },
     {
       "id": "docs",
@@ -37,7 +38,7 @@
       "description": "docs.tantilium.cloud",
       "since": "2026-11-29T07:12:44.705Z",
       "status": "operational",
-      "latencyMs": 444
+      "latencyMs": 513
     },
     {
       "id": "console",
@@ -45,7 +46,7 @@
       "description": "The Tantilium dashboard at platform.tantilium.cloud",
       "since": "2026-11-25T19:12:29.660Z",
       "status": "operational",
-      "latencyMs": 579
+      "latencyMs": 707
     },
     {
       "id": "signin",
@@ -53,7 +54,7 @@
       "description": "Login, accounts and API keys",
       "since": "2026-11-25T19:12:29.660Z",
       "status": "operational",
-      "latencyMs": 490
+      "latencyMs": 712
     },
     {
       "id": "api",
@@ -61,7 +62,7 @@
       "description": "Apps, environments and clusters",
       "since": "2026-11-21T23:57:30.742Z",
       "status": "operational",
-      "latencyMs": 583
+      "latencyMs": 524
     },
     {
       "id": "deployments",
@@ -69,15 +70,16 @@
       "description": "Image builds and rollouts",
       "since": "2026-11-29T07:12:44.705Z",
       "status": "operational",
-      "latencyMs": 614
+      "latencyMs": 559
     },
     {
       "id": "billing",
       "name": "Billing",
       "description": "Plans, invoices and payments",
-      "since": "2026-11-28T10:55:54.590Z",
-      "status": "operational",
-      "latencyMs": 614
+      "since": "2026-11-29T16:19:02.418Z",
+      "status": "maintenance",
+      "latencyMs": 9990,
+      "reason": "Maintenance mode"
     }
   ]
 }
