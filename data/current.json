@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:44:45.508Z",
+  "updatedAt": "2026-11-30T03:45:18.569Z",
   "overall": "maintenance",
   "maintenanceMode": {
     "title": "Tantilium is in maintenance mode",
@@ -29,7 +29,7 @@
       "description": "tantilium.cloud",
       "since": "2026-11-29T22:44:45.508Z",
       "status": "operational",
-      "latencyMs": 666
+      "latencyMs": 533
     },
     {
       "id": "docs",
@@ -37,7 +37,7 @@
       "description": "docs.tantilium.cloud",
       "since": "2026-11-29T22:44:45.508Z",
       "status": "maintenance",
-      "latencyMs": 466,
+      "latencyMs": 358,
       "reason": "Maintenance mode"
     },
     {
@@ -46,7 +46,7 @@
       "description": "The Tantilium dashboard at platform.tantilium.cloud",
       "since": "2026-11-25T19:12:29.660Z",
       "status": "operational",
-      "latencyMs": 633
+      "latencyMs": 556
     },
     {
       "id": "signin",
@@ -54,7 +54,7 @@
       "description": "Login, accounts and API keys",
       "since": "2026-11-25T19:12:29.660Z",
       "status": "operational",
-      "latencyMs": 529
+      "latencyMs": 463
     },
     {
       "id": "api",
@@ -62,7 +62,7 @@
       "description": "Apps, environments and clusters",
       "since": "2026-11-21T23:57:30.742Z",
       "status": "operational",
-      "latencyMs": 547
+      "latencyMs": 518
     },
     {
       "id": "deployments",
@@ -70,7 +70,7 @@
       "description": "Image builds and rollouts",
       "since": "2026-11-29T22:44:45.508Z",
       "status": "maintenance",
-      "latencyMs": 487,
+      "latencyMs": 380,
       "reason": "Maintenance mode"
     },
     {
@@ -79,7 +79,7 @@
       "description": "Plans, invoices and payments",
       "since": "2026-11-29T16:19:02.418Z",
       "status": "maintenance",
-      "latencyMs": 495,
+      "latencyMs": 387,
       "reason": "Maintenance mode"
     }
   ]
