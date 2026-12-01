@@ -108,6 +108,12 @@
         "degraded": 0,
         "down": 0,
         "maintenance": 0
+      },
+      "2026-12-01": {
+        "ok": 1,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0
       }
     },
     "api": {
@@ -215,6 +221,12 @@
       },
       "2026-11-30": {
         "ok": 2,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0
+      },
+      "2026-12-01": {
+        "ok": 1,
         "degraded": 0,
         "down": 0,
         "maintenance": 0
@@ -328,6 +340,12 @@
         "degraded": 0,
         "down": 0,
         "maintenance": 1
+      },
+      "2026-12-01": {
+        "ok": 0,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 1
       }
     },
     "deployments": {
@@ -435,6 +453,12 @@
       },
       "2026-11-30": {
         "ok": 1,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 1
+      },
+      "2026-12-01": {
+        "ok": 0,
         "degraded": 0,
         "down": 0,
         "maintenance": 1
@@ -548,6 +572,12 @@
         "degraded": 0,
         "down": 0,
         "maintenance": 1
+      },
+      "2026-12-01": {
+        "ok": 0,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 1
       }
     },
     "website": {
@@ -658,6 +688,12 @@
         "degraded": 0,
         "down": 0,
         "maintenance": 0
+      },
+      "2026-12-01": {
+        "ok": 1,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0
       }
     },
     "console": {
@@ -765,6 +801,12 @@
       },
       "2026-11-30": {
         "ok": 2,
+        "degraded": 0,
+        "down": 0,
+        "maintenance": 0
+      },
+      "2026-12-01": {
+        "ok": 1,
         "degraded": 0,
         "down": 0,
         "maintenance": 0
