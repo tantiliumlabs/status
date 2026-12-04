@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T10:09:54.514Z",
-  "overall": "operational",
+  "updatedAt": "2026-12-04T19:03:38.876Z",
+  "overall": "maintenance",
   "maintenanceMode": {
     "title": "Tantilium is in maintenance mode",
     "message": "We're carrying out planned work on the platform, so the console, sign-in and API are offline for now. Your apps and data are safe. We'll post updates here and bring services back as soon as the work is finished."
@@ -29,15 +29,16 @@
       "description": "tantilium.cloud",
       "since": "2026-11-29T22:44:45.508Z",
       "status": "operational",
-      "latencyMs": 567
+      "latencyMs": 574
     },
     {
       "id": "docs",
       "name": "Documentation",
       "description": "docs.tantilium.cloud",
-      "since": "2026-12-04T10:09:54.514Z",
-      "status": "operational",
-      "latencyMs": 398
+      "since": "2026-12-04T19:03:38.876Z",
+      "status": "maintenance",
+      "latencyMs": 349,
+      "reason": "Maintenance mode"
     },
     {
       "id": "console",
@@ -45,7 +46,7 @@
       "description": "The Tantilium dashboard at platform.tantilium.cloud",
       "since": "2026-11-25T19:12:29.660Z",
       "status": "operational",
-      "latencyMs": 488
+      "latencyMs": 468
     },
     {
       "id": "signin",
@@ -53,7 +54,7 @@
       "description": "Login, accounts and API keys",
       "since": "2026-11-25T19:12:29.660Z",
       "status": "operational",
-      "latencyMs": 405
+      "latencyMs": 381
     },
     {
       "id": "api",
@@ -61,23 +62,25 @@
       "description": "Apps, environments and clusters",
       "since": "2026-11-21T23:57:30.742Z",
       "status": "operational",
-      "latencyMs": 464
+      "latencyMs": 377
     },
     {
       "id": "deployments",
       "name": "Builds and deployments",
       "description": "Image builds and rollouts",
-      "since": "2026-12-04T10:09:54.514Z",
-      "status": "operational",
-      "latencyMs": 498
+      "since": "2026-12-04T19:03:38.876Z",
+      "status": "maintenance",
+      "latencyMs": 337,
+      "reason": "Maintenance mode"
     },
     {
       "id": "billing",
       "name": "Billing",
       "description": "Plans, invoices and payments",
-      "since": "2026-12-04T10:09:54.514Z",
-      "status": "operational",
-      "latencyMs": 491
+      "since": "2026-12-04T19:03:38.876Z",
+      "status": "maintenance",
+      "latencyMs": 348,
+      "reason": "Maintenance mode"
     }
   ]
 }
