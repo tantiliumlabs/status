@@ -140,7 +140,7 @@
         "maintenance": 0
       },
       "2026-12-06": {
-        "ok": 3,
+        "ok": 4,
         "degraded": 0,
         "down": 0,
         "maintenance": 0
@@ -286,7 +286,7 @@
         "maintenance": 0
       },
       "2026-12-06": {
-        "ok": 3,
+        "ok": 4,
         "degraded": 0,
         "down": 0,
         "maintenance": 0
@@ -432,7 +432,7 @@
         "maintenance": 2
       },
       "2026-12-06": {
-        "ok": 3,
+        "ok": 4,
         "degraded": 0,
         "down": 0,
         "maintenance": 0
@@ -581,7 +581,7 @@
         "ok": 2,
         "degraded": 0,
         "down": 0,
-        "maintenance": 1
+        "maintenance": 2
       }
     },
     "docs": {
@@ -724,7 +724,7 @@
         "maintenance": 1
       },
       "2026-12-06": {
-        "ok": 2,
+        "ok": 3,
         "degraded": 0,
         "down": 0,
         "maintenance": 1
@@ -870,7 +870,7 @@
         "maintenance": 0
       },
       "2026-12-06": {
-        "ok": 3,
+        "ok": 4,
         "degraded": 0,
         "down": 0,
         "maintenance": 0
@@ -1016,7 +1016,7 @@
         "maintenance": 1
       },
       "2026-12-06": {
-        "ok": 3,
+        "ok": 4,
         "degraded": 0,
         "down": 0,
         "maintenance": 0
